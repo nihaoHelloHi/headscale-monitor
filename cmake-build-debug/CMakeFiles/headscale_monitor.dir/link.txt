@@ -1,0 +1,1 @@
+/usr/bin/c++  -g  -rdynamic CMakeFiles/headscale_monitor.dir/main.cpp.o  -o headscale_monitor 

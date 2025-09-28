@@ -1,0 +1,14 @@
+//
+// Created by tangmin on 2025/9/28.
+//
+
+#ifndef HEADSCALE_MONITOR_IPPREFIX_CONTROLLER_H
+#define HEADSCALE_MONITOR_IPPREFIX_CONTROLLER_H
+
+
+class ipprefix_controller {
+
+};
+
+
+#endif //HEADSCALE_MONITOR_IPPREFIX_CONTROLLER_H

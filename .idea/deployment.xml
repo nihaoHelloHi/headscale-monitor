@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="PublishConfigData" remoteFilesAllowedToDisappearOnAutoupload="false">
+    <serverData>
+      <paths name="headscale-server (c96ee06c-4a23-458c-b242-354b5c262a15)">
+        <serverdata>
+          <mappings>
+            <mapping deploy="/tmp/tmp.Kk9DNREYWa" local="$PROJECT_DIR$" />
+          </mappings>
+          <excludedPaths>
+            <excludedPath local="true" path="$PROJECT_DIR$/cmake-build-debug" />
+          </excludedPaths>
+        </serverdata>
+      </paths>
+      <paths name="kylinSP1 (1918777d-ff3a-4062-be2e-35c9742ae007)">
+        <serverdata>
+          <mappings>
+            <mapping deploy="/tmp/headscale-monitor" local="$PROJECT_DIR$" />
+          </mappings>
+        </serverdata>
+      </paths>
+      <paths name="kylinSP1 (7d64bf37-a065-4435-b8fc-0fd53734a2b4)">
+        <serverdata>
+          <mappings>
+            <mapping local="$PROJECT_DIR$" web="/" />
+          </mappings>
+        </serverdata>
+      </paths>
+      <paths name="kylinV10 (0a33daeb-f1df-4053-bb99-01b686c2dca5)">
+        <serverdata>
+          <mappings>
+            <mapping local="$PROJECT_DIR$" web="/" />
+          </mappings>
+        </serverdata>
+      </paths>
+    </serverData>
+  </component>
+</project>
