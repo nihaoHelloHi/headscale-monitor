@@ -136,32 +136,167 @@ headscale-monitor_test/fast:
 	$(MAKE) -f test/CMakeFiles/headscale-monitor_test.dir/build.make test/CMakeFiles/headscale-monitor_test.dir/build
 .PHONY : headscale-monitor_test/fast
 
-main.o: main.cc.o
+controllers/ipprefix_controller.o: controllers/ipprefix_controller.cpp.o
+
+.PHONY : controllers/ipprefix_controller.o
+
+# target to build an object file
+controllers/ipprefix_controller.cpp.o:
+	$(MAKE) -f CMakeFiles/headscale-monitor.dir/build.make CMakeFiles/headscale-monitor.dir/controllers/ipprefix_controller.cpp.o
+.PHONY : controllers/ipprefix_controller.cpp.o
+
+controllers/ipprefix_controller.i: controllers/ipprefix_controller.cpp.i
+
+.PHONY : controllers/ipprefix_controller.i
+
+# target to preprocess a source file
+controllers/ipprefix_controller.cpp.i:
+	$(MAKE) -f CMakeFiles/headscale-monitor.dir/build.make CMakeFiles/headscale-monitor.dir/controllers/ipprefix_controller.cpp.i
+.PHONY : controllers/ipprefix_controller.cpp.i
+
+controllers/ipprefix_controller.s: controllers/ipprefix_controller.cpp.s
+
+.PHONY : controllers/ipprefix_controller.s
+
+# target to generate assembly for a file
+controllers/ipprefix_controller.cpp.s:
+	$(MAKE) -f CMakeFiles/headscale-monitor.dir/build.make CMakeFiles/headscale-monitor.dir/controllers/ipprefix_controller.cpp.s
+.PHONY : controllers/ipprefix_controller.cpp.s
+
+controllers/key_controller.o: controllers/key_controller.cpp.o
+
+.PHONY : controllers/key_controller.o
+
+# target to build an object file
+controllers/key_controller.cpp.o:
+	$(MAKE) -f CMakeFiles/headscale-monitor.dir/build.make CMakeFiles/headscale-monitor.dir/controllers/key_controller.cpp.o
+.PHONY : controllers/key_controller.cpp.o
+
+controllers/key_controller.i: controllers/key_controller.cpp.i
+
+.PHONY : controllers/key_controller.i
+
+# target to preprocess a source file
+controllers/key_controller.cpp.i:
+	$(MAKE) -f CMakeFiles/headscale-monitor.dir/build.make CMakeFiles/headscale-monitor.dir/controllers/key_controller.cpp.i
+.PHONY : controllers/key_controller.cpp.i
+
+controllers/key_controller.s: controllers/key_controller.cpp.s
+
+.PHONY : controllers/key_controller.s
+
+# target to generate assembly for a file
+controllers/key_controller.cpp.s:
+	$(MAKE) -f CMakeFiles/headscale-monitor.dir/build.make CMakeFiles/headscale-monitor.dir/controllers/key_controller.cpp.s
+.PHONY : controllers/key_controller.cpp.s
+
+main.o: main.cpp.o
 
 .PHONY : main.o
 
 # target to build an object file
-main.cc.o:
-	$(MAKE) -f CMakeFiles/headscale-monitor.dir/build.make CMakeFiles/headscale-monitor.dir/main.cc.o
-.PHONY : main.cc.o
+main.cpp.o:
+	$(MAKE) -f CMakeFiles/headscale-monitor.dir/build.make CMakeFiles/headscale-monitor.dir/main.cpp.o
+.PHONY : main.cpp.o
 
-main.i: main.cc.i
+main.i: main.cpp.i
 
 .PHONY : main.i
 
 # target to preprocess a source file
-main.cc.i:
-	$(MAKE) -f CMakeFiles/headscale-monitor.dir/build.make CMakeFiles/headscale-monitor.dir/main.cc.i
-.PHONY : main.cc.i
+main.cpp.i:
+	$(MAKE) -f CMakeFiles/headscale-monitor.dir/build.make CMakeFiles/headscale-monitor.dir/main.cpp.i
+.PHONY : main.cpp.i
 
-main.s: main.cc.s
+main.s: main.cpp.s
 
 .PHONY : main.s
 
 # target to generate assembly for a file
-main.cc.s:
-	$(MAKE) -f CMakeFiles/headscale-monitor.dir/build.make CMakeFiles/headscale-monitor.dir/main.cc.s
-.PHONY : main.cc.s
+main.cpp.s:
+	$(MAKE) -f CMakeFiles/headscale-monitor.dir/build.make CMakeFiles/headscale-monitor.dir/main.cpp.s
+.PHONY : main.cpp.s
+
+services/hs_conn.o: services/hs_conn.cpp.o
+
+.PHONY : services/hs_conn.o
+
+# target to build an object file
+services/hs_conn.cpp.o:
+	$(MAKE) -f CMakeFiles/headscale-monitor.dir/build.make CMakeFiles/headscale-monitor.dir/services/hs_conn.cpp.o
+.PHONY : services/hs_conn.cpp.o
+
+services/hs_conn.i: services/hs_conn.cpp.i
+
+.PHONY : services/hs_conn.i
+
+# target to preprocess a source file
+services/hs_conn.cpp.i:
+	$(MAKE) -f CMakeFiles/headscale-monitor.dir/build.make CMakeFiles/headscale-monitor.dir/services/hs_conn.cpp.i
+.PHONY : services/hs_conn.cpp.i
+
+services/hs_conn.s: services/hs_conn.cpp.s
+
+.PHONY : services/hs_conn.s
+
+# target to generate assembly for a file
+services/hs_conn.cpp.s:
+	$(MAKE) -f CMakeFiles/headscale-monitor.dir/build.make CMakeFiles/headscale-monitor.dir/services/hs_conn.cpp.s
+.PHONY : services/hs_conn.cpp.s
+
+services/ipprefix_manager.o: services/ipprefix_manager.cpp.o
+
+.PHONY : services/ipprefix_manager.o
+
+# target to build an object file
+services/ipprefix_manager.cpp.o:
+	$(MAKE) -f CMakeFiles/headscale-monitor.dir/build.make CMakeFiles/headscale-monitor.dir/services/ipprefix_manager.cpp.o
+.PHONY : services/ipprefix_manager.cpp.o
+
+services/ipprefix_manager.i: services/ipprefix_manager.cpp.i
+
+.PHONY : services/ipprefix_manager.i
+
+# target to preprocess a source file
+services/ipprefix_manager.cpp.i:
+	$(MAKE) -f CMakeFiles/headscale-monitor.dir/build.make CMakeFiles/headscale-monitor.dir/services/ipprefix_manager.cpp.i
+.PHONY : services/ipprefix_manager.cpp.i
+
+services/ipprefix_manager.s: services/ipprefix_manager.cpp.s
+
+.PHONY : services/ipprefix_manager.s
+
+# target to generate assembly for a file
+services/ipprefix_manager.cpp.s:
+	$(MAKE) -f CMakeFiles/headscale-monitor.dir/build.make CMakeFiles/headscale-monitor.dir/services/ipprefix_manager.cpp.s
+.PHONY : services/ipprefix_manager.cpp.s
+
+services/key_manager.o: services/key_manager.cpp.o
+
+.PHONY : services/key_manager.o
+
+# target to build an object file
+services/key_manager.cpp.o:
+	$(MAKE) -f CMakeFiles/headscale-monitor.dir/build.make CMakeFiles/headscale-monitor.dir/services/key_manager.cpp.o
+.PHONY : services/key_manager.cpp.o
+
+services/key_manager.i: services/key_manager.cpp.i
+
+.PHONY : services/key_manager.i
+
+# target to preprocess a source file
+services/key_manager.cpp.i:
+	$(MAKE) -f CMakeFiles/headscale-monitor.dir/build.make CMakeFiles/headscale-monitor.dir/services/key_manager.cpp.i
+.PHONY : services/key_manager.cpp.i
+
+services/key_manager.s: services/key_manager.cpp.s
+
+.PHONY : services/key_manager.s
+
+# target to generate assembly for a file
+services/key_manager.cpp.s:
+	$(MAKE) -f CMakeFiles/headscale-monitor.dir/build.make CMakeFiles/headscale-monitor.dir/services/key_manager.cpp.s
+.PHONY : services/key_manager.cpp.s
 
 # Help Target
 help:
@@ -173,9 +308,24 @@ help:
 	@echo "... edit_cache"
 	@echo "... headscale-monitor"
 	@echo "... headscale-monitor_test"
+	@echo "... controllers/ipprefix_controller.o"
+	@echo "... controllers/ipprefix_controller.i"
+	@echo "... controllers/ipprefix_controller.s"
+	@echo "... controllers/key_controller.o"
+	@echo "... controllers/key_controller.i"
+	@echo "... controllers/key_controller.s"
 	@echo "... main.o"
 	@echo "... main.i"
 	@echo "... main.s"
+	@echo "... services/hs_conn.o"
+	@echo "... services/hs_conn.i"
+	@echo "... services/hs_conn.s"
+	@echo "... services/ipprefix_manager.o"
+	@echo "... services/ipprefix_manager.i"
+	@echo "... services/ipprefix_manager.s"
+	@echo "... services/key_manager.o"
+	@echo "... services/key_manager.i"
+	@echo "... services/key_manager.s"
 .PHONY : help
 
 

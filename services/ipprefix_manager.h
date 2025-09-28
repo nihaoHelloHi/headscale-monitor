@@ -1,0 +1,14 @@
+//
+// Created by 1877365685 on 2025/9/28.
+//
+
+#ifndef HEADSCALE_MONITOR_IPPREFIX_MANAGER_H
+#define HEADSCALE_MONITOR_IPPREFIX_MANAGER_H
+
+
+class ipprefix_manager {
+
+};
+
+
+#endif //HEADSCALE_MONITOR_IPPREFIX_MANAGER_H
