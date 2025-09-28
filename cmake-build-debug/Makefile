@@ -111,44 +111,57 @@ depend:
 .PHONY : depend
 
 #=============================================================================
-# Target rules for targets named headscale_monitor
+# Target rules for targets named headscale-monitor
 
 # Build rule for target.
-headscale_monitor: cmake_check_build_system
-	$(MAKE) -f CMakeFiles/Makefile2 headscale_monitor
-.PHONY : headscale_monitor
+headscale-monitor: cmake_check_build_system
+	$(MAKE) -f CMakeFiles/Makefile2 headscale-monitor
+.PHONY : headscale-monitor
 
 # fast build rule for target.
-headscale_monitor/fast:
-	$(MAKE) -f CMakeFiles/headscale_monitor.dir/build.make CMakeFiles/headscale_monitor.dir/build
-.PHONY : headscale_monitor/fast
+headscale-monitor/fast:
+	$(MAKE) -f CMakeFiles/headscale-monitor.dir/build.make CMakeFiles/headscale-monitor.dir/build
+.PHONY : headscale-monitor/fast
 
-main.o: main.cpp.o
+#=============================================================================
+# Target rules for targets named headscale-monitor_test
+
+# Build rule for target.
+headscale-monitor_test: cmake_check_build_system
+	$(MAKE) -f CMakeFiles/Makefile2 headscale-monitor_test
+.PHONY : headscale-monitor_test
+
+# fast build rule for target.
+headscale-monitor_test/fast:
+	$(MAKE) -f test/CMakeFiles/headscale-monitor_test.dir/build.make test/CMakeFiles/headscale-monitor_test.dir/build
+.PHONY : headscale-monitor_test/fast
+
+main.o: main.cc.o
 
 .PHONY : main.o
 
 # target to build an object file
-main.cpp.o:
-	$(MAKE) -f CMakeFiles/headscale_monitor.dir/build.make CMakeFiles/headscale_monitor.dir/main.cpp.o
-.PHONY : main.cpp.o
+main.cc.o:
+	$(MAKE) -f CMakeFiles/headscale-monitor.dir/build.make CMakeFiles/headscale-monitor.dir/main.cc.o
+.PHONY : main.cc.o
 
-main.i: main.cpp.i
+main.i: main.cc.i
 
 .PHONY : main.i
 
 # target to preprocess a source file
-main.cpp.i:
-	$(MAKE) -f CMakeFiles/headscale_monitor.dir/build.make CMakeFiles/headscale_monitor.dir/main.cpp.i
-.PHONY : main.cpp.i
+main.cc.i:
+	$(MAKE) -f CMakeFiles/headscale-monitor.dir/build.make CMakeFiles/headscale-monitor.dir/main.cc.i
+.PHONY : main.cc.i
 
-main.s: main.cpp.s
+main.s: main.cc.s
 
 .PHONY : main.s
 
 # target to generate assembly for a file
-main.cpp.s:
-	$(MAKE) -f CMakeFiles/headscale_monitor.dir/build.make CMakeFiles/headscale_monitor.dir/main.cpp.s
-.PHONY : main.cpp.s
+main.cc.s:
+	$(MAKE) -f CMakeFiles/headscale-monitor.dir/build.make CMakeFiles/headscale-monitor.dir/main.cc.s
+.PHONY : main.cc.s
 
 # Help Target
 help:
@@ -158,7 +171,8 @@ help:
 	@echo "... depend"
 	@echo "... rebuild_cache"
 	@echo "... edit_cache"
-	@echo "... headscale_monitor"
+	@echo "... headscale-monitor"
+	@echo "... headscale-monitor_test"
 	@echo "... main.o"
 	@echo "... main.i"
 	@echo "... main.s"

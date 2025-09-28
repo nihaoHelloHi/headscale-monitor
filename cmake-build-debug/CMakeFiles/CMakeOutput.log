@@ -461,3 +461,99 @@ Parsed CXX implicit link information from above output:
   implicit fwks: []
 
 
+Determining if the include file any exists passed with the following output:
+Change Dir: /tmp/tmp.Kk9DNREYWa/cmake-build-debug/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_d4372/fast && /usr/bin/make -f CMakeFiles/cmTC_d4372.dir/build.make CMakeFiles/cmTC_d4372.dir/build
+make[1]: Entering directory '/tmp/tmp.Kk9DNREYWa/cmake-build-debug/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_d4372.dir/CheckIncludeFile.cxx.o
+/usr/bin/c++     -o CMakeFiles/cmTC_d4372.dir/CheckIncludeFile.cxx.o -c /tmp/tmp.Kk9DNREYWa/cmake-build-debug/CMakeFiles/CMakeTmp/CheckIncludeFile.cxx
+Linking CXX executable cmTC_d4372
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_d4372.dir/link.txt --verbose=1
+/usr/bin/c++       CMakeFiles/cmTC_d4372.dir/CheckIncludeFile.cxx.o  -o cmTC_d4372 
+make[1]: Leaving directory '/tmp/tmp.Kk9DNREYWa/cmake-build-debug/CMakeFiles/CMakeTmp'
+
+
+
+Determining if the include file string_view exists passed with the following output:
+Change Dir: /tmp/tmp.Kk9DNREYWa/cmake-build-debug/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_c5585/fast && /usr/bin/make -f CMakeFiles/cmTC_c5585.dir/build.make CMakeFiles/cmTC_c5585.dir/build
+make[1]: Entering directory '/tmp/tmp.Kk9DNREYWa/cmake-build-debug/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_c5585.dir/CheckIncludeFile.cxx.o
+/usr/bin/c++     -o CMakeFiles/cmTC_c5585.dir/CheckIncludeFile.cxx.o -c /tmp/tmp.Kk9DNREYWa/cmake-build-debug/CMakeFiles/CMakeTmp/CheckIncludeFile.cxx
+Linking CXX executable cmTC_c5585
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_c5585.dir/link.txt --verbose=1
+/usr/bin/c++       CMakeFiles/cmTC_c5585.dir/CheckIncludeFile.cxx.o  -o cmTC_c5585 
+make[1]: Leaving directory '/tmp/tmp.Kk9DNREYWa/cmake-build-debug/CMakeFiles/CMakeTmp'
+
+
+
+Determining if the include file pthread.h exists passed with the following output:
+Change Dir: /tmp/tmp.Kk9DNREYWa/cmake-build-debug/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_b7495/fast && /usr/bin/make -f CMakeFiles/cmTC_b7495.dir/build.make CMakeFiles/cmTC_b7495.dir/build
+make[1]: Entering directory '/tmp/tmp.Kk9DNREYWa/cmake-build-debug/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_b7495.dir/CheckIncludeFile.cxx.o
+/usr/bin/c++     -o CMakeFiles/cmTC_b7495.dir/CheckIncludeFile.cxx.o -c /tmp/tmp.Kk9DNREYWa/cmake-build-debug/CMakeFiles/CMakeTmp/CheckIncludeFile.cxx
+Linking CXX executable cmTC_b7495
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_b7495.dir/link.txt --verbose=1
+/usr/bin/c++       CMakeFiles/cmTC_b7495.dir/CheckIncludeFile.cxx.o  -o cmTC_b7495 
+make[1]: Leaving directory '/tmp/tmp.Kk9DNREYWa/cmake-build-debug/CMakeFiles/CMakeTmp'
+
+
+
+Determining if the function pthread_create exists in the pthread passed with the following output:
+Change Dir: /tmp/tmp.Kk9DNREYWa/cmake-build-debug/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_399bf/fast && /usr/bin/make -f CMakeFiles/cmTC_399bf.dir/build.make CMakeFiles/cmTC_399bf.dir/build
+make[1]: Entering directory '/tmp/tmp.Kk9DNREYWa/cmake-build-debug/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_399bf.dir/CheckFunctionExists.cxx.o
+/usr/bin/c++    -DCHECK_FUNCTION_EXISTS=pthread_create   -o CMakeFiles/cmTC_399bf.dir/CheckFunctionExists.cxx.o -c /tmp/tmp.Kk9DNREYWa/cmake-build-debug/CMakeFiles/CheckLibraryExists/CheckFunctionExists.cxx
+Linking CXX executable cmTC_399bf
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_399bf.dir/link.txt --verbose=1
+/usr/bin/c++   -DCHECK_FUNCTION_EXISTS=pthread_create    CMakeFiles/cmTC_399bf.dir/CheckFunctionExists.cxx.o  -o cmTC_399bf  -lpthread 
+make[1]: Leaving directory '/tmp/tmp.Kk9DNREYWa/cmake-build-debug/CMakeFiles/CMakeTmp'
+
+
+
+Determining if the include file filesystem exists passed with the following output:
+Change Dir: /tmp/tmp.Kk9DNREYWa/cmake-build-debug/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_1f9e3/fast && /usr/bin/make -f CMakeFiles/cmTC_1f9e3.dir/build.make CMakeFiles/cmTC_1f9e3.dir/build
+make[1]: Entering directory '/tmp/tmp.Kk9DNREYWa/cmake-build-debug/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_1f9e3.dir/CheckIncludeFile.cxx.o
+/usr/bin/c++     -o CMakeFiles/cmTC_1f9e3.dir/CheckIncludeFile.cxx.o -c /tmp/tmp.Kk9DNREYWa/cmake-build-debug/CMakeFiles/CMakeTmp/CheckIncludeFile.cxx
+Linking CXX executable cmTC_1f9e3
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_1f9e3.dir/link.txt --verbose=1
+/usr/bin/c++       CMakeFiles/cmTC_1f9e3.dir/CheckIncludeFile.cxx.o  -o cmTC_1f9e3 
+make[1]: Leaving directory '/tmp/tmp.Kk9DNREYWa/cmake-build-debug/CMakeFiles/CMakeTmp'
+
+
+
+Performing C++ SOURCE FILE Test CXX_FILESYSTEM_NO_LINK_NEEDED succeeded with the following output:
+Change Dir: /tmp/tmp.Kk9DNREYWa/cmake-build-debug/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_117be/fast && /usr/bin/make -f CMakeFiles/cmTC_117be.dir/build.make CMakeFiles/cmTC_117be.dir/build
+make[1]: Entering directory '/tmp/tmp.Kk9DNREYWa/cmake-build-debug/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_117be.dir/src.cxx.o
+/usr/bin/c++    -DCXX_FILESYSTEM_NO_LINK_NEEDED -std=c++17   -std=c++17 -o CMakeFiles/cmTC_117be.dir/src.cxx.o -c /tmp/tmp.Kk9DNREYWa/cmake-build-debug/CMakeFiles/CMakeTmp/src.cxx
+Linking CXX executable cmTC_117be
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_117be.dir/link.txt --verbose=1
+/usr/bin/c++   -DCXX_FILESYSTEM_NO_LINK_NEEDED -std=c++17    CMakeFiles/cmTC_117be.dir/src.cxx.o  -o cmTC_117be 
+make[1]: Leaving directory '/tmp/tmp.Kk9DNREYWa/cmake-build-debug/CMakeFiles/CMakeTmp'
+
+
+...and run output:
+/tmp/tmp.Kk9DNREYWa/cmake-build-debug
+Return value: 1
+Source file was:
+        #include <cstdio>
+        #include <filesystem>
+
+        int main() {
+            auto cwd = std::filesystem::current_path();
+            printf("%s", cwd.generic_string().c_str());
+            return EXIT_SUCCESS;
+        }
+    

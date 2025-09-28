@@ -1,3 +1,6 @@
 /tmp/tmp.Kk9DNREYWa/cmake-build-debug/CMakeFiles/rebuild_cache.dir
 /tmp/tmp.Kk9DNREYWa/cmake-build-debug/CMakeFiles/edit_cache.dir
-/tmp/tmp.Kk9DNREYWa/cmake-build-debug/CMakeFiles/headscale_monitor.dir
+/tmp/tmp.Kk9DNREYWa/cmake-build-debug/CMakeFiles/headscale-monitor.dir
+/tmp/tmp.Kk9DNREYWa/cmake-build-debug/test/CMakeFiles/rebuild_cache.dir
+/tmp/tmp.Kk9DNREYWa/cmake-build-debug/test/CMakeFiles/edit_cache.dir
+/tmp/tmp.Kk9DNREYWa/cmake-build-debug/test/CMakeFiles/headscale-monitor_test.dir
